@@ -128,5 +128,9 @@ CONFIG_SYSTEM_NSH=y
 CONFIG_SYSTEM_DHCPC_RENEW=y
 CONFIG_SYSTEM_PING=y
 
+# --- Board control (required by watchdog_task for BOARDIOC_RESET) ---
+CONFIG_BOARDCTL=y
+CONFIG_BOARDCTL_RESET=y
+
 # --- Smart meter application ---
 CONFIG_SMARTMETER=y
