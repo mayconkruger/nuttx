@@ -50,17 +50,13 @@
 #  error "NGPIOINT is > 0 and GPIO interrupts aren't enabled"
 #endif
 
-/* Output pins. GPIO15 is used as an example, any other outputs could be
- * used.
- */
+/* Output pin: GPIO26 → SX1278 RST (registered as /dev/gpio0) */
 
-#define GPIO_OUT1    15
+#define GPIO_OUT1    26
 
-/* Input pins. GPIO18 is used as an example, any other inputs could be
- * used.
- */
+/* Input pin: GPIO27 → SX1278 DIO0 TxDone/RxDone (registered as /dev/gpio1) */
 
-#define GPIO_IN1     18
+#define GPIO_IN1     27
 
 /* Interrupt pins. GPIO0 is used as an example, any other inputs could be
  * used. This is the BOOT button.
