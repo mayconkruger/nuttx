@@ -27,3 +27,7 @@
  */
 
 echo "rcS file is called!"
+
+#ifdef CONFIG_SMARTMETER
+smartmeter &
+#endif
